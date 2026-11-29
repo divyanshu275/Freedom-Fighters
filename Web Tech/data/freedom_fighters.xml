@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<freedom_fighters>
+  <fighter id="1"><name>Mahatma Gandhi</name><birth_year>1869</birth_year><contribution>Non-violent resistance and mass campaigns</contribution></fighter>
+  <fighter id="2"><name>Bhagat Singh</name><birth_year>1907</birth_year><contribution>Revolutionary ideas and writings</contribution></fighter>
+  <fighter id="3"><name>Subhas Chandra Bose</name><birth_year>1897</birth_year><contribution>Leadership of the Indian National Army</contribution></fighter>
+  <fighter id="4"><name>Rani Lakshmibai</name><birth_year>1828</birth_year><contribution>Leadership in the uprising of 1857</contribution></fighter>
+  <fighter id="5"><name>Sarojini Naidu</name><birth_year>1879</birth_year><contribution>Political leadership and advocacy of women's participation</contribution></fighter>
+</freedom_fighters>
